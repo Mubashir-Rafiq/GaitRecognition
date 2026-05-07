@@ -1,0 +1,76 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# PyTorch
+*.pth
+*.ckpt
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Datasets and Large Files
+cleaned_dataset/
+dataset/
+raw_dataset/
+*.pkl
+*.pickle
+
+# Training Outputs
+work/
+logs/
+*.log
+pretreatment.log
+
+# Model Checkpoints
+checkpoint/
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.bak
+*.backup
+*~
+
+# Reports and Results
+*.txt
+!requirements.txt
+classification_report.txt
